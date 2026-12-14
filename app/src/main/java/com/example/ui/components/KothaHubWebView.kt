@@ -13,6 +13,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.webkit.CookieManager
 import android.webkit.PermissionRequest
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.URLUtil
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
@@ -29,6 +30,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
@@ -77,6 +79,7 @@ fun KothaHubWebView(
     var swipeRefreshRef by remember { mutableStateOf<SwipeRefreshLayout?>(null) }
     var customView by remember { mutableStateOf<View?>(null) }
     var customViewCallback by remember { mutableStateOf<WebChromeClient.CustomViewCallback?>(null) }
+    val latestInitialUrl by rememberUpdatedState(initialUrl)
 
     LaunchedEffect(commands, webViewRef) {
         val wv = webViewRef ?: return@LaunchedEffect
@@ -92,7 +95,7 @@ fun KothaHubWebView(
                 WebViewCommand.ReloadLastValid -> {
                     val current = wv.url
                     if (current.isNullOrBlank() || current == "about:blank") {
-                        wv.loadUrl(initialUrl)
+                        wv.loadUrl(latestInitialUrl)
                     } else {
                         wv.reload()
                     }
@@ -252,6 +255,14 @@ fun KothaHubWebView(
                             view?.loadUrl("about:blank")
                             onMainFrameError()
                         }
+                    }
+
+                    override fun onRenderProcessGone(
+                        view: WebView?,
+                        detail: RenderProcessGoneDetail?
+                    ): Boolean {
+                        onMainFrameError()
+                        return true
                     }
                 }
 
