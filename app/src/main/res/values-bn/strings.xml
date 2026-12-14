@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">KothaHub</string>
+    <string name="brand_tagline">সংযুক্ত থাকুন, শেয়ার করুন ও আপডেট পান</string>
+
+    <!-- Offline & Error States (strictly no domain URLs) -->
+    <string name="offline_title">ইন্টারনেট সংযোগ বিচ্ছিন্ন</string>
+    <string name="offline_subtitle">আপনার ডিভাইসটি এখন অফলাইনে রয়েছে। ইন্টারনেট সংযোগ ফিরে আসার সাথে সাথেই অ্যাপটি স্বয়ংক্রিয়ভাবে যুক্ত হয়ে সব নতুন নোটিফিকেশন পৌঁছে দেবে।</string>
+    <string name="offline_auto_waiting">সংযোগের জন্য অপেক্ষা করা হচ্ছে…</string>
+    <string name="offline_retry_button">আবার চেষ্টা করুন</string>
+    <string name="offline_view_alerts_button">সংরক্ষিত নোটিফিকেশন দেখুন</string>
+    <string name="reconnected_banner">অনলাইনে ফিরেছেন — ফিড ও নোটিফিকেশন সিঙ্ক হচ্ছে</string>
+    <string name="loading_feed">কথাহাবের সাথে যুক্ত হচ্ছে…</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alerts_name">কমিউনিটি নোটিফিকেশন</string>
+    <string name="notif_channel_alerts_desc">লাইক, কমেন্ট, ফ্রেন্ড রিকোয়েস্ট এবং কমিউনিটি আপডেট</string>
+    <string name="notif_channel_messages_name">মেসেজ অ্যালার্ট</string>
+    <string name="notif_channel_messages_desc">নতুন চ্যাট মেসেজ এবং কথোপকথনের নোটিফিকেশন</string>
+    <string name="notif_sheet_title">নোটিফিকেশন</string>
+    <string name="notif_sheet_empty_title">এখনও কোনো নোটিফিকেশন নেই</string>
+    <string name="notif_sheet_empty_body">নতুন লাইক, কমেন্ট ও মেসেজ এলে এখানে দেখাবে এবং ডিভাইসে পুশ নোটিফিকেশন হিসেবে পৌঁছাবে।</string>
+    <string name="notif_mark_all_read">সব পঠিত</string>
+    <string name="notif_clear_all">মুছুন</string>
+    <string name="notif_sync_now">সিঙ্ক করুন</string>
+    <string name="notif_new_activity_title">কথাহাবে নতুন অ্যাক্টিভিটি</string>
+    <string name="notif_new_activity_body_single">আপনার ১টি নতুন নোটিফিকেশন অপেক্ষা করছে।</string>
+    <string name="notif_new_activity_body_multi">আপনার %1$dটি নতুন নোটিফিকেশন অপেক্ষা করছে।</string>
+    <string name="notif_new_message_title">নতুন মেসেজ</string>
+    <string name="notif_new_message_body_single">আপনি ১টি নতুন মেসেজ পেয়েছেন।</string>
+    <string name="notif_new_message_body_multi">আপনি %1$dটি নতুন মেসেজ পেয়েছেন।</string>
+
+    <!-- Permissions Setup -->
+    <string name="perm_title">অ্যাপ পারমিশনসমূহ</string>
+    <string name="perm_subtitle">ভয়েস কল, কন্টাক্ট, নোটিফিকেশন, ক্যামেরা ও ছবি-ভিডিও আপলোডের জন্য প্রয়োজনীয় পারমিশন দিন।</string>
+    <string name="perm_item_phone">ফোন ও অডিও</string>
+    <string name="perm_item_phone_desc">ভয়েস রুম ও কল সঠিকভাবে পরিচালনার জন্য</string>
+    <string name="perm_item_contacts">কন্টাক্ট</string>
+    <string name="perm_item_contacts_desc">বন্ধুদের দ্রুত খুঁজে পেতে</string>
+    <string name="perm_item_notifications">নোটিফিকেশন</string>
+    <string name="perm_item_notifications_desc">নেট ফিরলেই প্রতিটি নোটিফিকেশন ফোনে পাঠাতে</string>
+    <string name="perm_item_camera">ক্যামেরা</string>
+    <string name="perm_item_camera_desc">সরাসরি ছবি ও রিলস ভিডিও ধারণ করতে</string>
+    <string name="perm_item_gallery">ফটো ও গ্যালারি</string>
+    <string name="perm_item_gallery_desc">নিরাপদ ফটো পিকারের মাধ্যমে ছবি-ভিডিও আপলোডের জন্য প্রস্তুত</string>
+    <string name="perm_allow_all">পারমিশন দিন</string>
+    <string name="perm_later">পরে</string>
+
+    <!-- Media Chooser -->
+    <string name="chooser_title">মিডিয়া নির্বাচন করুন</string>
+    <string name="chooser_gallery">ফটো ও গ্যালারি</string>
+    <string name="chooser_camera">ক্যামেরা দিয়ে ছবি তুলুন</string>
+
+    <!-- Accessibility -->
+    <string name="cd_offline_illustration">ইন্টারনেট বিচ্ছিন্ন অবস্থার ছবি</string>
+    <string name="cd_app_logo">কথাহাব লোগো</string>
+    <string name="cd_close">বন্ধ করুন</string>
+</resources>

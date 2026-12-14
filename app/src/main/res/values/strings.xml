@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">KothaHub</string>
+    <string name="brand_tagline">Connect, share, and stay updated</string>
+
+    <!-- Offline & Error States (strictly no domain URLs) -->
+    <string name="offline_title">You are offline</string>
+    <string name="offline_subtitle">Your internet connection appears to be disconnected. We will automatically reconnect and deliver your new notifications as soon as you are back online.</string>
+    <string name="offline_auto_waiting">Waiting for connection…</string>
+    <string name="offline_retry_button">Try Again</string>
+    <string name="offline_view_alerts_button">View Saved Alerts</string>
+    <string name="reconnected_banner">Back online — syncing feed and alerts</string>
+    <string name="loading_feed">Connecting to KothaHub…</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alerts_name">Community Alerts</string>
+    <string name="notif_channel_alerts_desc">Likes, comments, friend requests, and community updates</string>
+    <string name="notif_channel_messages_name">Direct Messages</string>
+    <string name="notif_channel_messages_desc">New chat messages and conversation alerts</string>
+    <string name="notif_sheet_title">Notifications</string>
+    <string name="notif_sheet_empty_title">No alerts yet</string>
+    <string name="notif_sheet_empty_body">New likes, comments, and messages will appear here and push to your device automatically when online.</string>
+    <string name="notif_mark_all_read">Mark all read</string>
+    <string name="notif_clear_all">Clear</string>
+    <string name="notif_sync_now">Sync Now</string>
+    <string name="notif_new_activity_title">New KothaHub Activity</string>
+    <string name="notif_new_activity_body_single">You have 1 new notification waiting.</string>
+    <string name="notif_new_activity_body_multi">You have %1$d new notifications waiting.</string>
+    <string name="notif_new_message_title">New Message</string>
+    <string name="notif_new_message_body_single">You received 1 new message.</string>
+    <string name="notif_new_message_body_multi">You received %1$d new messages.</string>
+
+    <!-- Permissions Setup -->
+    <string name="perm_title">App Permissions</string>
+    <string name="perm_subtitle">Grant permissions for smooth calls, contacts, alerts, camera, and instant photo or gallery uploads.</string>
+    <string name="perm_item_phone">Phone &amp; Audio</string>
+    <string name="perm_item_phone_desc">Manage voice rooms and call audio smoothly</string>
+    <string name="perm_item_contacts">Contacts</string>
+    <string name="perm_item_contacts_desc">Find friends and connect faster</string>
+    <string name="perm_item_notifications">Notifications</string>
+    <string name="perm_item_notifications_desc">Deliver every alert as soon as internet reconnects</string>
+    <string name="perm_item_camera">Camera</string>
+    <string name="perm_item_camera_desc">Capture photos and Reels directly</string>
+    <string name="perm_item_gallery">Photos &amp; Gallery</string>
+    <string name="perm_item_gallery_desc">Built-in secure Photo Picker ready for uploads</string>
+    <string name="perm_allow_all">Allow Permissions</string>
+    <string name="perm_later">Later</string>
+
+    <!-- Media Chooser -->
+    <string name="chooser_title">Choose Media</string>
+    <string name="chooser_gallery">Photos &amp; Gallery</string>
+    <string name="chooser_camera">Take Photo with Camera</string>
+
+    <!-- Accessibility -->
+    <string name="cd_offline_illustration">Disconnected network illustration</string>
+    <string name="cd_app_logo">KothaHub logo</string>
+    <string name="cd_close">Close</string>
+</resources>
